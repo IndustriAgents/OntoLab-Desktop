@@ -4,6 +4,8 @@ OntoLab turns manuals, specifications and other documents into a reviewed knowle
 
 **[Download the latest release](https://github.com/IndustriAgents/OntoLab-Desktop/releases)** · [Website](https://industriagents.com/context/ontolab) · [Documentation](https://docs.industriagents.com/ontolab/)
 
+[Source and contributions](https://github.com/IndustriAgents/OntoLab) · [Install](#install) · [Sample project](#get-started)
+
 ## Requirements
 
 - A Mac with Apple silicon (M1 or later)
@@ -56,3 +58,7 @@ Open the bundled sample project, a technical manual for a distributing station, 
 This is a preview. Back up important projects before updating. Questions, bugs and feature requests: [hi@industriagents.com](mailto:hi@industriagents.com).
 
 The OntoLab source code is not published in this repository.
+
+## Community resources
+
+[Project standards](https://github.com/IndustriAgents/.github/blob/main/PROJECT_STANDARDS.md) · [Get help](https://github.com/IndustriAgents/.github/blob/main/SUPPORT.md) · [Research and roadmap](https://github.com/IndustriAgents/.github/blob/main/ROADMAP.md)
